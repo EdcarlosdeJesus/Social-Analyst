@@ -3,38 +3,38 @@
 #🌐 Projetos
 
 
-👋 Bem-vindo ao meu portfólio de projetos dedicados a **SOC Nível 1 e 2**! Este repositório reúne uma série de laboratórios, projetos práticos e estudos de caso que demonstram meu aprendizado e habilidades nesta área fascinante. Aqui, você encontrará conteúdos que apresentará uma ampla gama de ferramentas e cenários de análise da vida real, permitindo me tornar um Analista de Segurança Júnior de sucesso.:wink:  
+👋 Welcome to my portfolio of projects dedicated to **SOC Level 1 and 2**! This repository brings together a series of labs, hands-on projects, and case studies that showcase my learning and skills in this fascinating field. Here, you will find content covering a wide range of tools and real-world analysis scenarios, all of which have helped me develop into a successful Junior Security Analyst.:wink:  
 
 ## 📚 Índice
 
-- [Introdução](#introdução)
-- [Projetos](#projetos)
-  - [Laboratórios de Cursos](#laboratórios-de-cursos)
-  - [Tecnologias Utilizadas](#tecnologias-utilizadas)
-- [Como Contribuir](#como-contribuir)
-- [Licença](#licença)
+- [Introduction](#introduction)
+- [Projects](#projects)
+  - [Course Laboratories](#course-laboratories)
+  - [Technologies Used](#technologies-used)
+- [How to Contribute](#how-to-contribute)
+- [License](#license)
 
-##  Introdução🛠️
+##  Introduction🛠️
 
 
-   Na função de Analista de Segurança Júnior, se torna um Especialista em Triagem. Gastarando uma parte significativa do  tempo fazendo a triagem ou monitorando os logs e alertas de eventos.
+ In the role of Junior Security Analyst, one becomes a Triage Specialist, spending a significant portion of their time triaging or monitoring event logs and alerts.
 
-As responsabilidades de um Analista de Segurança Júnior ou Analista de SOC de Nível 1 incluem o seguinte:
+The responsibilities of a Junior Security Analyst—or Tier 1 SOC Analyst—include the following:
 
-- Monitore e investigue alertas (na maioria das vezes, é um ambiente de operações SOC 24 horas por dia, 7 dias por semana)
-- Configurar e gerenciar ferramentas de segurança
-- Desenvolver e implementar assinaturas IDS
-- Encaminhe os incidentes de segurança para o Nível 2 e o Líder da Equipe, se necessário
+- Monitor and investigate alerts (typically within a 24/7 SOC operations environment)
+- Configure and manage security tools
+- Develop and implement IDS signatures
+- Escalate security incidents to Tier 2 and the Team Lead, when necessary
 
-## Projetos
+## Projects
 
-###  Laboratórios de Cursos💻
+### Course Labs 💻
 
- Aqui estão alguns laboratórios realizados durante o curso no Tryhackme :
+Here are some labs completed during the course on TryHackMe:
 
-1. **Laboratório Analista de Segurança Júnior** 🚀
-   - Descrição: Um dia na vida de um Analista de Segurança Júnior (Associado).
-   - [Ver Projeto](https://github.com/EdcarlosdeJesus/Um-dia-na-vida-de-um-Analista-de-Seguran-a-J-nior-Associado-/blob/main/README.md )
+1. **Junior Security Analyst Lab** 🚀
+- Description: A day in the life of a Junior Security Analyst (Associate).
+   - [View Project](https://github.com/EdcarlosdeJesus/Um-dia-na-vida-de-um-Analista-de-Seguran-a-J-nior-Associado-/blob/main/README.md )
 
 
   
@@ -42,20 +42,18 @@ As responsabilidades de um Analista de Segurança Júnior ou Analista de SOC de 
 
 ---
  
- ##  Tecnologias utilizadas⚙️
+## Technologies Used⚙️
 
-- **Tryhackme** 🖥️
-- **kali linux** :computer:
- 
- 
+- **TryHackMe** 🖥️
+- **Kali Linux** 🖥️
 
-##  Como Contribuir🤝
+## How to Contribute🤝
 
-Se você deseja contribuir para este repositório ou tem sugestões, sinta-se à vontade para abrir uma issue ou enviar um pull request. Estou sempre aberto a melhorias e novas ideias!
+If you would like to contribute to this repository or have any suggestions, feel free to open an issue or submit a pull request. I am always open to improvements and new ideas!
 
-##  Licença📜
+## License📜
 
-Este projeto está licenciado sob a **Licença MIT**. 
+This project is licensed under the **MIT License**.
 
 
-🙏Agradeço por visitar meu portfólio! Espero que você encontre os projetos úteis e inspiradores. 🌟
+🙏Thank you for visiting my portfolio! I hope you find the projects useful and inspiring. 🌟
