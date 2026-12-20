@@ -1,6 +1,6 @@
 # Social Analyst
 
-#🌐 Projetos
+##🌐 Projetos
 
 
 👋 Welcome to my portfolio of projects dedicated to **SOC Level 1 and 2**! This repository brings together a series of labs, hands-on projects, and case studies that showcase my learning and skills in this fascinating field. Here, you will find content covering a wide range of tools and real-world analysis scenarios, all of which have helped me develop into a successful Junior Security Analyst.
