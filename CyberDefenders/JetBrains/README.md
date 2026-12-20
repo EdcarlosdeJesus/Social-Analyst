@@ -286,10 +286,8 @@ The investigation involved several attacker behaviors that can be mapped to the 
 | Exploitation of public-facing application | T1190 |
 | Command execution | T1059 |
 | Webshell activity | T1505.003 |
-| Credential manipulation | [To be validated] |
-| Container escape attempt | [To be validated] |
+| Credential manipulation | T1565.001 |
 
-> MITRE mappings should be validated against the exact behavior observed in the PCAP rather than inferred only from the scenario description.
 
 ---
 
