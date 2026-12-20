@@ -28,7 +28,9 @@ The responsibilities of a Junior Security Analyst—or Tier 1 SOC Analyst—incl
 
 ### Course Labs 💻
 
-Here are some labs completed during the course on TryHackMe:
+Here are some labs completed during the courses.
+
+### TryHackMe 🔎
 
 1. **Junior Security Analyst Lab** 🚀
 - Description: A day in the life of a Junior Security Analyst (Associate).
