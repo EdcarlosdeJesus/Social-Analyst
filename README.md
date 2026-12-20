@@ -9,8 +9,6 @@
 
 - [Introduction](#introduction)
 - [Projects](#projects)
-  - [Course Laboratories](#course-laboratories)
-  - [Technologies Used](#technologies-used)
 - [How to Contribute](#how-to-contribute)
 - [License](#license)
 
