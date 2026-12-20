@@ -360,7 +360,9 @@ Planned evidence:
 - Webshell upload
 - First command execution
 - Credential manipulation
-- Container escape attempt
+- docker command
+  <img width="2398" height="897" alt="Docker" src="https://github.com/user-attachments/assets/056c0408-7cf8-48f3-9f1a-88e572f681a3" />
+
 - Relevant Wireshark filters
 
 ---
