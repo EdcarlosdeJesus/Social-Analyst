@@ -359,7 +359,7 @@ Planned evidence:
 - Credential manipulation
   <img width="2526" height="898" alt="username" src="https://github.com/user-attachments/assets/8a060f04-806e-4447-856f-6907c7b1be1a" />
   
-- docker command
+- Docker command
   <img width="2398" height="897" alt="Docker" src="https://github.com/user-attachments/assets/056c0408-7cf8-48f3-9f1a-88e572f681a3" />
 
 ---
