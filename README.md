@@ -1,4 +1,4 @@
-# Analista Soc
+# Social Analyst
 
 #🌐 Projetos
 
