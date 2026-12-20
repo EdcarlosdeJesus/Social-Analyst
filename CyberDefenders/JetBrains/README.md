@@ -381,3 +381,5 @@ This lab strengthened my practical skills in **Network Forensics, Incident Respo
 **Category:** Network Forensics  
 **Difficulty:** Easy  
 **Primary Tool:** Wireshark
+
+https://cyberdefenders.org/blueteam-ctf-challenges/achievements/edcarlosdejesus1/jetbrains/ 
