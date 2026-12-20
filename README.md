@@ -34,7 +34,11 @@ Here are some labs completed during the course on TryHackMe:
 - Description: A day in the life of a Junior Security Analyst (Associate).
    - [View Project](https://github.com/EdcarlosdeJesus/Um-dia-na-vida-de-um-Analista-de-Seguran-a-J-nior-Associado-/blob/main/README.md )
 
+### CyberDefenders 🔎
 
+2. **JetBrains Investigation** 🚀  
+- Description: Blue Team investigation focused on PCAP analysis, suspicious HTTP requests, malicious file upload, webshell activity, and command execution.
+  - [View Project](CyberDefenders/JetBrains/README.md)
   
 
 
