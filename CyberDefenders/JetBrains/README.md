@@ -353,17 +353,14 @@ Evidence and screenshots from the investigation will be added after completing t
 
 Planned evidence:
 
-- Attacker IP identification
 - TeamCity version
-- Exploitation request
-- Account creation
-- Webshell upload
-- First command execution
+<img width="2119" height="915" alt="Version" src="https://github.com/user-attachments/assets/110ae838-1a81-4ac2-a8f7-d2ef76d7edb2" />
+
 - Credential manipulation
+  <img width="2526" height="898" alt="username" src="https://github.com/user-attachments/assets/8a060f04-806e-4447-856f-6907c7b1be1a" />
+  
 - docker command
   <img width="2398" height="897" alt="Docker" src="https://github.com/user-attachments/assets/056c0408-7cf8-48f3-9f1a-88e572f681a3" />
-
-- Relevant Wireshark filters
 
 ---
 
